@@ -1,0 +1,17 @@
+version: 3.0.3
+apkFileName: hypervs.FinShellWallet.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 31
+  targetSdkVersion: 33
+versionInfo:
+  versionCode: 33
+  versionName: VS-8.1.ST
+resourcesInfo:
+  packageId: 127
+  keepRawValues: true
+doNotCompress:
+- arsc
+- AndroidManifest.xml
