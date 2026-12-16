@@ -388,4 +388,5 @@
     <string name="wednesday_short">Wed</string>
     <string name="wednesday_shortest">Wed</string>
     <string name="yesterday">Yesterday</string>
+    <string name="chooser_all_apps">Xem tất cả</string>
 </resources>

@@ -1023,4 +1023,8 @@ hoặc nhấn nút Tăng âm lượng
     <string name="xiaomi_poco_f1">POCO F1</string>
     <string name="zte">ZTE</string>
     <string name="zte_phone">ZTE</string>
+    <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <string name="wallpaper_group_butterfly_title">Bướm</string>
+    <string name="wallpaper_group_creatures_title">Kỳ quan sinh vật</string>
+    <string name="wallpaper_group_fold_dynamic_title">Hình nền động cho màn hình gập</string>
 </resources>

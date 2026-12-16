@@ -1243,4 +1243,5 @@ dành riêng cho mỗi ứng dụng"</string>
     <string name="tof_learn_wave_left_tip">Wave your hand left to switch songs</string>
     <string name="tof_learn_wave_right_tip">Wave your hand right to switch songs</string>
     <string name="tof_learn_wave_up_tip">Wave your hand up to go to the next page</string>
+    <string name="freeform_guide_dialog_got_it_button">Đã hiểu</string>
 </resources>

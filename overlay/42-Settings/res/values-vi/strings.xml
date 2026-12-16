@@ -15361,4 +15361,19 @@ Khi mở ứng dụng bằng tiện ích, bạn cần xác minh danh tính. Cũn
     <string name="zen_schedule_rule_change_metadata_hint_text">Mẫu: {action:add|update|delete|toggle, name:string, startHour:0-23, startMinute:0-59, endHour:0-23, endMinute:0-59, days:[int 1-7](1=CN..7=T7), enabled:bool}. ID quy tắc đích được truyền qua itemizationKeys (không bắt buộc với add). Mọi trường đều bắt buộc cho mọi action; các trường không đổi phải được truyền với giá trị hiện tại.</string>
     <string name="zen_schedule_rule_hint_text">Mảng JSON các quy tắc theo lịch. Mã hóa days: 1=CN, 2=T2, 3=T3, 4=T4, 5=T5, 6=T6, 7=T7. Mảng rỗng [] khi không có quy tắc nào.</string>
     <string name="zen_settings_description">Trang cài đặt Không làm phiền để quản lý công tắc chính, chế độ chỉ khi khóa màn hình, người gọi được phép và cảnh báo cuộc gọi lặp lại. Các cài đặt con của Không làm phiền chỉ có hiệu lực khi Không làm phiền đang bật.</string>
+    <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <string name="charge_light_state_summary">Dải đèn sáng lên khi sạc</string>
+    <string name="charge_light_state_title">Hiệu ứng đèn khi sạc</string>
+    <string name="choose_sim_pin_protection_mode">Chọn chế độ bảo vệ SIM</string>
+    <string name="color_mixed_light">Màu phối %d</string>
+    <string name="confirm_new_sim_pin_after_mismatch">Mã PIN không khớp. Hãy xác nhận mã PIN mới của SIM.</string>
+    <string name="confirm_new_sim_pin_title">Xác nhận mã PIN mới của SIM</string>
+    <string name="enter_current_sim_pin_after_mismatch">Sai mã PIN. Số lần thử còn lại: %1$d</string>
+    <string name="enter_current_sim_pin_hint">Nhập mã PIN hiện tại của thẻ SIM</string>
+    <string name="first_sim_card_slot_title">Khe thẻ SIM thứ nhất</string>
+    <string name="pick_up_gesture_wakeup_not_effect_summary">Không hoạt động khi màn hình phụ đang bật</string>
+    <string name="provide_new_sim_pin_title">Mã PIN mới của SIM</string>
+    <string name="second_sim_card_slot_title">Khe thẻ SIM thứ hai</string>
+    <string name="sim_pin_protection_mode_automatic">Tự động (Android quản lý)</string>
+    <string name="sim_pin_protection_mode_manual">Thủ công</string>
 </resources>

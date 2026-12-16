@@ -243,4 +243,7 @@ Kiểm tra trạng thái trong \"Nhiệm vụ gần đây\"."</item>
         <item quantity="other">%d clip</item>
     </plurals>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <plurals name="photo_agent_ai_points_first_sale_hint_v2">
+        <item quantity="other">Bạn còn %2$d lần tạo ảnh miễn phí trước %1$s</item>
+    </plurals>
 </resources>

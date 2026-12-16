@@ -344,4 +344,26 @@
     <plurals name="weather_temperature_desc">
         <item quantity="other">Nhiệt độ: %1$s độ, %2$s</item>
     </plurals>
+    <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <plurals name="group_photo_select_bg_title">
+        <item quantity="other">Chọn %1$d ảnh nền %2$s</item>
+    </plurals>
+    <plurals name="group_photo_select_person_title">
+        <item quantity="other">Chọn %1$d ảnh chủ thể %2$s</item>
+    </plurals>
+    <plurals name="rear_ai_app_pic_count_limit_toast">
+        <item quantity="other">Chọn tối đa %d ảnh</item>
+    </plurals>
+    <plurals name="rear_ai_companion_generate_too_frequent_toast">
+        <item quantity="other">Thử quá nhiều lần. Hãy thử lại sau %1$d phút.</item>
+    </plurals>
+    <plurals name="rear_screen_ai_app_added_count">
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="rear_screen_free_count">
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="rear_screen_total_count">
+        <item quantity="other">Tổng cộng %d lần</item>
+    </plurals>
 </resources>

@@ -3167,4 +3167,6 @@ Service availability depends on your local carrier."</string>
     <string name="xcap_setting_summary">Call barring, Voicemail &amp; call forwarding, and Call waiting</string>
     <string name="xcap_setting_title">Call service settings</string>
     <string name="xiaoai_assistant_setting_title">Mi AI Call Assistant</string>
+    <string name="enable_2g_protection_summary">Tránh dùng mạng 2G vì kém an toàn hơn. Khả năng kết nối có thể bị hạn chế ở một số nơi. Cuộc gọi khẩn cấp luôn được phép.</string>
+    <string name="enable_2g_protection_title">Bảo vệ khỏi mạng 2G</string>
 </resources>

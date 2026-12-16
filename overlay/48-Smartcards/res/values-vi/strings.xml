@@ -2168,4 +2168,6 @@ Delta update size: %2$s"</string>
     <string name="xiaomi_update_sdk_external_storage_unavailable">Storage unavailable, please check the SD card.</string>
     <string name="xiaomi_update_sdk_update_dialog_cancel">Not now</string>
     <string name="xiaomi_update_sdk_update_dialog_ok">Update</string>
+    <string name="car_key_name_length_exceed_limit">Tên chìa khóa quá dài</string>
+    <string name="nextpay_door_card_edit_card_name_setting">Đặt thông tin thẻ</string>
 </resources>

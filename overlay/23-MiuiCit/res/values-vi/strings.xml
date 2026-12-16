@@ -957,4 +957,5 @@ Please click the appropriate button according to the number you hear"</string>
     <string name="waiting">Waiting for 4s.</string>
     <string name="warm_light_title">Warm Light</string>
     <string name="wifi_power_test_testing">Wifi Power Testing...</string>
+    <string name="cit_touch_auto_test_waiting">Đang tự kiểm tra tấm cảm ứng, vui lòng chờ…</string>
 </resources>

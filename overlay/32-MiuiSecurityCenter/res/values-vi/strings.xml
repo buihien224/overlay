@@ -8615,4 +8615,26 @@ Bổ sung cho việc giảm khả năng nhìn từ góc nghiêng, hệ thống c
     <string name="warningcenter_policeassist_privacy"><Data>"Tôi đã đọc và đồng ý với &lt;a href=\"%1$s\">Thỏa thuận người dùng&lt;/a> và &lt;a href=\"%2$s\">Chính sách quyền riêng tư&lt;/a>."</Data></string>
     <string name="warningcenter_policeassist_privacy_tip"><Data>"Sau khi bật Vị trí khẩn cấp, trong trường hợp bạn gọi 110, 120, 119 hoặc 122, hệ thống sẽ tự động lấy vị trí của bạn và gửi cho cảnh sát qua SMS hoặc Internet để giúp họ phản ứng nhanh hơn.&lt;br>Để Vị trí khẩn cấp cung cấp các dịch vụ cơ bản, tính năng cần kết nối Internet và truy cập vị trí của bạn. Nếu bạn không đồng ý cấp các quyền cần thiết trên, hoặc không cho phép chúng tôi thu thập và sử dụng thông tin này, tính năng sẽ không hoạt động đúng. Bạn có thể chọn không dùng tính năng này, hoặc tắt bất cứ lúc nào để ngừng sử dụng.&lt;br>Hãy đọc và đồng ý với &lt;a href=\"%1$s\">Thông báo người dùng&lt;/a> này và &lt;a href=\"%2$s\">Chính sách quyền riêng tư của Vị trí khẩn cấp&lt;/a> trước khi tiếp tục."</Data></string>
     <string name="warningcenter_policeassist_privacy_tip_new"><Data>"Sau khi bật Vị trí khẩn cấp, trong trường hợp bạn gọi 110, 120, 119, 122 hoặc 12122, hệ thống sẽ tự động lấy vị trí của bạn và gửi cho cảnh sát qua SMS hoặc Internet để giúp họ phản ứng nhanh hơn.&lt;br>Để Vị trí khẩn cấp cung cấp các dịch vụ cơ bản, tính năng cần kết nối Internet và truy cập vị trí của bạn. Nếu bạn không đồng ý cấp các quyền cần thiết trên, hoặc không cho phép chúng tôi thu thập và sử dụng thông tin này, tính năng sẽ không hoạt động đúng. Bạn có thể chọn không dùng tính năng này, hoặc tắt bất cứ lúc nào để ngừng sử dụng.&lt;br>Hãy đọc và đồng ý với &lt;a href=\"%1$s\">Thông báo người dùng&lt;/a> này và &lt;a href=\"%2$s\">Chính sách quyền riêng tư của Vị trí khẩn cấp&lt;/a> trước khi tiếp tục."</Data></string>
+    <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <string name="applock_mirroring_biometric_paused">Đang phản chiếu màn hình, tạm dừng xác thực sinh trắc học</string>
+    <string name="game_island_channel_name">Thông báo trò chơi</string>
+    <string name="game_island_click_enter_game">Nhấn để mở trò chơi</string>
+    <string name="game_island_enter_game">Mở</string>
+    <string name="game_island_revived">Đã hồi sinh</string>
+    <string name="game_island_reviving">Đang hồi sinh</string>
+    <string name="game_toolbox_d2_185hz_conflict_disabled">Tốc độ khung hình và độ phân giải hiện tại quá cao. Đã tắt GPU rời.</string>
+    <string name="game_toolbox_d2_185hz_conflict_reject">Tốc độ khung hình và độ phân giải hiện tại quá cao nên không thể bật GPU rời</string>
+    <string name="open_screen_resolution_tip_cancel">Hủy</string>
+    <string name="open_screen_resolution_tip_content">Hãy đặt độ phân giải màn hình thành WQHD+ trong Cài đặt trước khi tiếp tục.</string>
+    <string name="open_screen_resolution_tip_set">Cài đặt</string>
+    <string name="open_screen_resolution_tip_title">Chú ý</string>
+    <string name="peep_protection_v2_enhanced_effect_summary">Giảm độ sáng màn hình để người khác khó nhìn thấy nội dung hơn</string>
+    <string name="peep_protection_v2_enhanced_effect_title">Tăng cường riêng tư</string>
+    <string name="st_confirm_call_all_dialog_message_all_open_summary">Cuộc gọi từ mọi số không có trong danh sách ngoại lệ số và khu vực sẽ tự động bị ngắt, kể cả cuộc gọi từ danh bạ. Chặn ngay?</string>
+    <string name="st_confirm_call_all_dialog_message_strange_open_summary">Cuộc gọi từ mọi số không có trong danh bạ hoặc danh sách ngoại lệ số và khu vực sẽ tự động bị ngắt. Vẫn chặn?</string>
+    <string name="st_confirm_dialog_btn_positive">Chặn</string>
+    <string name="st_confirm_dialog_summary_message_oversea_call">Cuộc gọi từ mọi số quốc tế sẽ tự động bị ngắt. Vẫn chặn?</string>
+    <string name="st_confirm_dialog_title_oversea_call">Chặn cuộc gọi quốc tế?</string>
+    <string name="st_intercept_all_dialog_title">Chặn tất cả cuộc gọi?</string>
+    <string name="st_intercept_dialog_strange_title">Chặn cuộc gọi từ người lạ?</string>
 </resources>

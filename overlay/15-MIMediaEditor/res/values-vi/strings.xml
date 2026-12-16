@@ -4405,4 +4405,5 @@ Bạn sẽ nhận được thông báo khi hoàn tất."</string>
     <string name="miuix_accessibility_title">Tiêu đề</string>
     <string name="filter_film_relaxation">Ngày thảnh thơi</string>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
+    <string name="legendary_recent_task_deleted">Tệp đã bị xóa hoặc bị hỏng</string>
 </resources>

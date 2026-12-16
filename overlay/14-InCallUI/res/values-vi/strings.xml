@@ -505,4 +505,5 @@
     <string name="video_call_downgrade_insufficient_bandwidth">Insufficient bandwidth, downgrade to voice call</string>
     <string name="vilte_call">ViLTE</string>
     <string name="viwifi_call">ViWifi</string>
+    <string name="ai_call_permission_denied_toast">Chưa cấp quyền micrô, danh bạ và nhật ký cuộc gọi. Không thể dùng Cuộc gọi AI.</string>
 </resources>

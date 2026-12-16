@@ -736,4 +736,7 @@ Cho phép Ghi chú ghi âm.</string>
     <string name="wearable_completion_channel_name">Note generation complete</string>
     <string name="wearable_guide_channel_name">Wearable device recordings</string>
     <string name="widget_mind_note_default_title">New mind map</string>
+    <string name="note_processing_channel_name">Xử lý bằng AI</string>
+    <string name="note_transcription_notification_text">Ghi chú sẽ tự động cập nhật khi hoàn tất</string>
+    <string name="note_transcription_notification_title">Đang chuyển bản ghi âm thành văn bản</string>
 </resources>
