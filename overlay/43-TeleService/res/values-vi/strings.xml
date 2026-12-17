@@ -2681,7 +2681,7 @@ Bạn vẫn muốn hủy kích hoạt eSIM?</string>
     <string name="accessibility_sliding_button_state_description_off">Turned off</string>
     <string name="accessibility_sliding_button_state_description_on">Turned on</string>
     <string name="according_to_carrier">Show preferences</string>
-    <string name="ai_call_setting_title">AI Call Assistant</string>
+    <string name="ai_call_setting_title">Trợ lý Cuộc gọi AI</string>
     <string name="alert_dialog_exit_ecm">{count, plural, =1 {The phone will be in Emergency Callback mode for one minute. While in this mode no apps using a data connection can be used. Do you want to exit now?} other {The phone will be in Emergency Callback mode for %s minutes. While in this mode no applications using a data connection can be used. Do you want to exit now?} }</string>
     <string name="alert_dialog_exit_ecm_without_data_restriction_hint">"{count, plural, =1 {The phone will be in emergency callback mode for one minute.
 Do you want to exit now?} other {The phone will be in emergency callback mode for %s minutes.
@@ -3166,7 +3166,8 @@ Service availability depends on your local carrier."</string>
     <string name="wifi_on">WLAN is connected</string>
     <string name="xcap_setting_summary">Call barring, Voicemail &amp; call forwarding, and Call waiting</string>
     <string name="xcap_setting_title">Call service settings</string>
-    <string name="xiaoai_assistant_setting_title">Mi AI Call Assistant</string>
+    <string name="xiaoai_assistant_setting_title">Trợ lý Cuộc gọi Mi AI</string>
     <string name="enable_2g_protection_summary">Tránh dùng mạng 2G vì kém an toàn hơn. Khả năng kết nối có thể bị hạn chế ở một số nơi. Cuộc gọi khẩn cấp luôn được phép.</string>
     <string name="enable_2g_protection_title">Bảo vệ khỏi mạng 2G</string>
+    <string name="ai_call_summary_notification_channel">Tóm tắt cuộc gọi AI</string>
 </resources>

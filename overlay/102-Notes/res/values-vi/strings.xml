@@ -739,4 +739,10 @@ Cho phép Ghi chú ghi âm.</string>
     <string name="note_processing_channel_name">Xử lý bằng AI</string>
     <string name="note_transcription_notification_text">Ghi chú sẽ tự động cập nhật khi hoàn tất</string>
     <string name="note_transcription_notification_title">Đang chuyển bản ghi âm thành văn bản</string>
+    <string name="ai_key_voice_note_cta_enable">Bật</string>
+    <string name="ai_key_voice_note_cta_later">Để sau</string>
+    <string name="ai_key_voice_note_cta_message">Để bảo vệ quyền riêng tư, bản ghi âm bắt đầu khi màn hình đang khóa sẽ không tự động chuyển thành văn bản. Sau khi bật, giọng nói sẽ được chuyển thành văn bản theo thời gian thực ngay cả khi màn hình khóa.</string>
+    <string name="ai_key_voice_note_cta_title">Ghi chú giọng nói bằng Phím AI</string>
+    <string name="ai_key_voice_note_desc">Cho phép chuyển giọng nói thành văn bản theo thời gian thực khi ghi âm trên màn hình khóa. AI đám mây sẽ tự động sắp xếp nội dung thành ghi chú có cấu trúc</string>
+    <string name="ai_key_voice_note_title">Ghi chú giọng nói bằng Phím AI</string>
 </resources>
