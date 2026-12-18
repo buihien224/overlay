@@ -163,6 +163,31 @@
 <string name="whichViewApplication">Mở bằng</string>
 <string name="whichViewApplicationLabel">Mở</string>
 <string name="whichViewApplicationNamed">Mở bằng %1$s</string>
+    <string name="miuix_bottom_sheet_accessibility_scroll_down_to_close">Vuốt xuống để đóng</string>
+    <string name="miuix_bottom_sheet_accessibility_state_maximized">Đã phóng to</string>
+    <string name="exit_button_label">Đóng</string>
+    <string name="shortcut_group_a11y_title">Chia sẻ trực tiếp</string>
+    <string name="sharing_link">Đang chia sẻ đường liên kết</string>
+    <string name="sharing_text">Đang chia sẻ văn bản</string>
+    <string name="more_files">{count, plural, =1 {+ # tệp khác} other {+ # tệp khác} }</string>
+    <string name="other_files">{count, plural, =1 {+ # tệp} other {+ # tệp} }</string>
+    <string name="sharing_files">{count, plural, =1 {Đang chia sẻ # tệp} other {Đã chọn # mục} }</string>
+    <string name="sharing_files_only">{count, plural, =1 {Chỉ tệp} other {Chỉ tệp} }</string>
+    <string name="sharing_files_with_link">{count, plural, =1 {Đang chia sẻ tệp kèm đường liên kết} other {Đang chia sẻ # tệp kèm đường liên kết} }</string>
+    <string name="sharing_files_with_text">{count, plural, =1 {Đang chia sẻ tệp kèm văn bản} other {Đang chia sẻ # tệp kèm văn bản} }</string>
+    <string name="sharing_images">{count, plural, =1 {Đang chia sẻ ảnh} other {Đã chọn # mục} }</string>
+    <string name="sharing_images_only">{count, plural, =1 {Chỉ ảnh} other {Chỉ ảnh} }</string>
+    <string name="sharing_images_with_link">{count, plural, =1 {Đang chia sẻ ảnh kèm đường liên kết} other {Đang chia sẻ # ảnh kèm đường liên kết} }</string>
+    <string name="sharing_images_with_text">{count, plural, =1 {Đang chia sẻ ảnh kèm văn bản} other {Đang chia sẻ # ảnh kèm văn bản} }</string>
+    <string name="sharing_videos">{count, plural, =1 {Đang chia sẻ video} other {Đã chọn # mục} }</string>
+    <string name="sharing_videos_only">{count, plural, =1 {Chỉ video} other {Chỉ video} }</string>
+    <string name="sharing_videos_with_link">{count, plural, =1 {Đang chia sẻ video kèm đường liên kết} other {Đang chia sẻ # video kèm đường liên kết} }</string>
+    <string name="sharing_videos_with_text">{count, plural, =1 {Đang chia sẻ video kèm văn bản} other {Đang chia sẻ # video kèm văn bản} }</string>
+    <string name="m3c_bottom_sheet_collapse_description">Thu gọn bảng dưới cùng</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Đóng bảng dưới cùng</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Tay cầm kéo</string>
+    <string name="m3c_bottom_sheet_expand_description">Mở rộng bảng dưới cùng</string>
+    <string name="m3c_bottom_sheet_pane_title">Bảng dưới cùng</string>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
     <string name="abc_action_bar_home_description">Navigate home</string>
     <string name="abc_action_bar_up_description">Navigate up</string>
@@ -199,7 +224,6 @@
     <string name="eras_ad">CE</string>
     <string name="eras_bc">BCE</string>
     <string name="evening">Afternoon</string>
-    <string name="exit_button_label">Dismiss</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_time_12hour">"h 'o''clock'"</string>
     <string name="fmt_time_24hour">"H 'o''clock'"</string>
@@ -210,11 +234,6 @@
     <string name="friday">Friday</string>
     <string name="friday_short">Fri</string>
     <string name="friday_shortest">Fri</string>
-    <string name="m3c_bottom_sheet_collapse_description">Collapse bottom sheet</string>
-    <string name="m3c_bottom_sheet_dismiss_description">Dismiss bottom sheet</string>
-    <string name="m3c_bottom_sheet_drag_handle_description">Drag handle</string>
-    <string name="m3c_bottom_sheet_expand_description">Expand bottom sheet</string>
-    <string name="m3c_bottom_sheet_pane_title">Bottom Sheet</string>
     <string name="m3c_button_group_more_options">More options</string>
     <string name="m3c_date_input_headline">Entered date</string>
     <string name="m3c_date_input_headline_description">Entered date: %1$s</string>
@@ -317,24 +336,7 @@
     <string name="month_september">September</string>
     <string name="month_september_short">Sep</string>
     <string name="month_september_shortest">Sep</string>
-    <string name="more_files">{count, plural, =1 {+ # more file} other {+ # more files} }</string>
-    <string name="other_files">{count, plural, =1 {+ # file} other {+ # files} }</string>
     <string name="pm">PM</string>
-    <string name="sharing_files">{count, plural, =1 {Sharing # file} other {# Items Selected} }</string>
-    <string name="sharing_files_only">{count, plural, =1 {File only} other {Files only} }</string>
-    <string name="sharing_files_with_link">{count, plural, =1 {Sharing file with link} other {Sharing # files with link} }</string>
-    <string name="sharing_files_with_text">{count, plural, =1 {Sharing file with text} other {Sharing # files with text} }</string>
-    <string name="sharing_images">{count, plural, =1 {Sharing image} other {# Items Selected} }</string>
-    <string name="sharing_images_only">{count, plural, =1 {Image only} other {Images only} }</string>
-    <string name="sharing_images_with_link">{count, plural, =1 {Sharing image with link} other {Sharing # images with link} }</string>
-    <string name="sharing_images_with_text">{count, plural, =1 {Sharing image with text} other {Sharing # images with text} }</string>
-    <string name="sharing_link">Sharing link</string>
-    <string name="sharing_text">Sharing text</string>
-    <string name="sharing_videos">{count, plural, =1 {Sharing video} other {# Items Selected} }</string>
-    <string name="sharing_videos_only">{count, plural, =1 {Video only} other {Videos only} }</string>
-    <string name="sharing_videos_with_link">{count, plural, =1 {Sharing video with link} other {Sharing # videos with link} }</string>
-    <string name="sharing_videos_with_text">{count, plural, =1 {Sharing video with text} other {Sharing # videos with text} }</string>
-    <string name="shortcut_group_a11y_title">Direct share targets</string>
     <string name="snackbar_pane_title">Alert</string>
     <string name="sunday_short">Sun</string>
     <string name="sunday_shortest">Sun</string>
