@@ -70,7 +70,7 @@
         <item quantity="other">%d mạng Wi-Fi</item>
     </plurals>
     <plurals name="dirty_wlan_count_china">
-        <item quantity="other">%d WLAN networks</item>
+        <item quantity="other">%d mạng WLAN</item>
     </plurals>
     <plurals name="error_retry_hour">
         <item quantity="other">%s giờ</item>
@@ -149,72 +149,75 @@
     </plurals>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
     <plurals name="display_number_of_devices">
-        <item quantity="other">Only showing the first %s non-trusted devices.</item>
+        <item quantity="other">Chỉ hiển thị %s thiết bị không tin cậy đầu tiên.</item>
     </plurals>
     <plurals name="e2ee_device_verification_num">
-        <item quantity="other">%s unverified devices</item>
+        <item quantity="other">%s thiết bị chưa xác minh</item>
     </plurals>
     <plurals name="local_lockscreen_error_hint_retry">
-        <item quantity="other">Too many attempts. Try again in %s seconds.</item>
+        <item quantity="other">Quá nhiều lần thử. Hãy thử lại sau %s giây.</item>
     </plurals>
     <plurals name="micloud_cloud_default_benefit_family_member_limit">
-        <item quantity="other">Share with up to %d family members</item>
+        <item quantity="other">Chia sẻ với tối đa %d thành viên gia đình</item>
     </plurals>
     <plurals name="micloud_cloud_default_benefit_recover_days">
-        <item quantity="other">Restore deleted items within %d days</item>
+        <item quantity="other">Khôi phục mục đã xóa trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_family_detail">
-        <item quantity="other">Shared with %1$d people. Family members used %2$s.</item>
+        <item quantity="other">Đã chia sẻ với %1$d người. Các thành viên gia đình đã dùng %2$s.</item>
     </plurals>
     <plurals name="micloud_preference_items_count">
-        <item quantity="other">%s items</item>
+        <item quantity="other">%s mục</item>
     </plurals>
     <plurals name="micloud_preference_photo_detail">
-        <item quantity="other">%1$s photos</item>
+        <item quantity="other">%1$s ảnh</item>
     </plurals>
     <plurals name="micloud_preference_premium_restore_deleted">
-        <item quantity="other">Premium members can restore items within %d days of deletion</item>
+        <item quantity="other">Thành viên Premium có thể khôi phục mục trong vòng %d ngày sau khi xóa</item>
     </plurals>
     <plurals name="micloud_preference_premium_restore_deleted_1">
-        <item quantity="other">Users without a membership can restore deleted items within %d days</item>
+        <item quantity="other">Người dùng không có gói thành viên có thể khôi phục mục đã xóa trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_premium_restore_deleted_2">
-        <item quantity="other">Mega members can restore deleted items within %d days</item>
+        <item quantity="other">Thành viên Mega có thể khôi phục mục đã xóa trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_premium_restore_deleted_3">
-        <item quantity="other">Ultra members can restore deleted items within %d days</item>
+        <item quantity="other">Thành viên Ultra có thể khôi phục mục đã xóa trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_record_detail">
-        <item quantity="other">%s items</item>
+        <item quantity="other">%s mục</item>
     </plurals>
     <plurals name="micloud_preference_recover_summary">
-        <item quantity="other">Users without a membership can restore contacts to any version saved within %d days</item>
+        <item quantity="other">Người dùng không có gói thành viên có thể khôi phục danh bạ về phiên bản bất kỳ đã lưu trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_recover_summary_1">
-        <item quantity="other">Premium members can restore contacts to any version saved within %d days</item>
+        <item quantity="other">Thành viên Premium có thể khôi phục danh bạ về phiên bản bất kỳ đã lưu trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_recover_summary_2">
-        <item quantity="other">Mega members can restore contacts to any version saved within %d days</item>
+        <item quantity="other">Thành viên Mega có thể khôi phục danh bạ về phiên bản bất kỳ đã lưu trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_recover_summary_3">
-        <item quantity="other">Ultra members can restore contacts to any version saved within %d days</item>
+        <item quantity="other">Thành viên Ultra có thể khôi phục danh bạ về phiên bản bất kỳ đã lưu trong vòng %d ngày</item>
     </plurals>
     <plurals name="micloud_preference_video_detail">
-        <item quantity="other">%1$s videos</item>
+        <item quantity="other">%1$s video</item>
     </plurals>
     <plurals name="not_authenticated_devices">
-        <item quantity="other">You have %s non-trusted devices in total.</item>
+        <item quantity="other">Bạn có tổng cộng %s thiết bị không tin cậy.</item>
     </plurals>
     <plurals name="other_lockscreen_error_hint_retry">
-        <item quantity="other">Too many attempts. Try again in %d days.</item>
+        <item quantity="other">Quá nhiều lần thử. Hãy thử lại sau %d ngày.</item>
     </plurals>
     <plurals name="provision_sync_items_status_off_title">
-        <item quantity="other">"Sync isn't turned on for %s items"</item>
+        <item quantity="other">Chưa bật đồng bộ cho %s mục</item>
     </plurals>
     <plurals name="verify_code_send_desc_more">
-        <item quantity="other">Enter the verification code sent to %6$d devices including %1$s, %2$s, %3$s, %4$s, and %5$s to continue.</item>
+        <item quantity="other">Nhập mã xác minh đã gửi đến %6$d thiết bị, gồm %1$s, %2$s, %3$s, %4$s và %5$s để tiếp tục.</item>
     </plurals>
     <plurals name="verify_open_SMS_dialog_positive_btn_timer">
-        <item quantity="other">Send new code (%ss)</item>
+        <item quantity="other">Gửi mã mới (%s giây)</item>
+    </plurals>
+    <plurals name="picker_title_selected">
+        <item quantity="other">Đã chọn %d mục</item>
     </plurals>
 </resources>

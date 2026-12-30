@@ -65,6 +65,6 @@
     </plurals>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
     <plurals name="offline_call_map_distance_meters">
-        <item quantity="other">Distance: %d meters</item>
+        <item quantity="other">Khoảng cách: %d mét</item>
     </plurals>
 </resources>

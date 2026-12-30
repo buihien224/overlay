@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="aggregate_title_contact">
+        <item quantity="other">Tạo %d liên hệ</item>
+    </plurals>
+    <plurals name="aggregate_title_default">
+        <item quantity="other">Tìm thấy %d mục</item>
+    </plurals>
+    <plurals name="aggregate_title_document">
+        <item quantity="other">Sao chép thông tin từ %d giấy tờ</item>
+    </plurals>
+    <plurals name="aggregate_title_flight">
+        <item quantity="other">Tra cứu %d chuyến bay</item>
+    </plurals>
+    <plurals name="aggregate_title_schedule">
+        <item quantity="other">Tạo %d sự kiện</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+</resources>

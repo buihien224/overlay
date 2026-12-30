@@ -8,7 +8,7 @@
     </string-array>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
     <string-array name="passport_account_user_gender_name">
-        <item>Male</item>
-        <item>Female</item>
+        <item>Nam</item>
+        <item>Nữ</item>
     </string-array>
 </resources>

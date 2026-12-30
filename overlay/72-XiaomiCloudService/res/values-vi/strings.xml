@@ -10,14 +10,14 @@
     <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
-    <string name="abc_menu_delete_shortcut_label">delete</string>
-    <string name="abc_menu_enter_shortcut_label">enter</string>
-    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_delete_shortcut_label">xóa</string>
+    <string name="abc_menu_enter_shortcut_label">nhập</string>
+    <string name="abc_menu_function_shortcut_label">Chức năng+</string>
     <string name="abc_menu_meta_shortcut_label">Meta+</string>
     <string name="abc_menu_shift_shortcut_label">Shift+</string>
-    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_space_shortcut_label">phím cách</string>
     <string name="abc_menu_sym_shortcut_label">Sym+</string>
-    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_prepend_shortcut_label">Trình đơn+</string>
     <string name="abc_search_hint">Tìm kiếm…</string>
     <string name="abc_searchview_description_clear">Xóa truy vấn</string>
     <string name="abc_searchview_description_query">Truy vấn tìm kiếm</string>
@@ -626,7 +626,7 @@ Thông tin vị trí có thể không được báo cáo khi kết nối mạng 
     <string name="pref_summary_sync_display_photo_on_wifi_only">Chỉ đồng bộ hình ảnh hồ sơ cá nhân của liên hệ khi bạn đã kết nối với mạng Wi-Fi</string>
     <string name="pref_title_sync_contacts_title">Đồng bộ liên hệ</string>
     <string name="pref_title_sync_display_photo_on_wifi_only">Chỉ sử dụng Wi-Fi để đồng bộ hình ảnh</string>
-    <string name="pref_title_sync_display_photo_on_wifi_only_china">Only use WLAN to sync photos</string>
+    <string name="pref_title_sync_display_photo_on_wifi_only_china">Chỉ dùng Wi-Fi để đồng bộ ảnh</string>
     <string name="preference_copied">Đã sao chép \"%1$s\" vào khay nhớ tạm.</string>
     <string name="privacy_and_agreement">Điều khoản và Điều kiện</string>
     <string name="privacy_dialog_finddevice_all_purpose_pad">Chào mừng sử dụng Tìm thiết bị! Bạn có thể sử dụng dịch vụ này để định vị, khóa hoặc xóa dữ liệu trên thiết bị của mình nếu bị mất.</string>
@@ -802,7 +802,7 @@ Thông tin vị trí có thể không được báo cáo khi kết nối mạng 
     <string name="share_weibo_not_installed">Weibo chưa được cài đặt.</string>
     <string name="share_weixin_not_installed">WeChat chưa được cài đặt.</string>
     <string name="soundrecorder_sync_only_in_wifi">Chỉ sử dụng Wi-Fi để đồng bộ</string>
-    <string name="soundrecorder_sync_only_in_wifi_china">Only use WLAN to sync</string>
+    <string name="soundrecorder_sync_only_in_wifi_china">Chỉ dùng Wi-Fi để đồng bộ</string>
     <string name="soundrecorder_sync_only_in_wifi_summary">Ghi âm sẽ không dùng dữ liệu di động để tải xuống hoặc tải lên các bản ghi âm</string>
     <string name="soundrecorder_sync_only_in_wifi_summary_china">Ghi âm sẽ không dùng dữ liệu di động để tải xuống hoặc tải lên các bản ghi âm</string>
     <string name="soundrecorder_sync_records">Đồng bộ với Đám mây Xiaomi</string>
@@ -1361,4 +1361,6 @@ Kiểm tra cài đặt mạng và thử lại."</string>
     <string name="privacy_doc_finddevice_with_telephony_feature_phone_with_inter_charge_hint_new">"Chào mừng đến với Tìm thiết bị! Bạn có thể dùng dịch vụ này để định vị, khóa hoặc xóa dữ liệu trên thiết bị khi bị mất. Bạn có thể truy cập &lt;font color=#3482FF>&lt;b>i.mi.com&lt;/b>&lt;/font> để định vị, khóa hoặc đặt lại thiết bị.&lt;br />&lt;br />Để kích hoạt các dịch vụ này, máy sẽ gửi &lt;xliff:g id=number_sms refersto=1>%1$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí quốc tế&lt;/b>&lt;/font>. Khi bạn đổi thẻ SIM, máy sẽ tự động gửi &lt;xliff:g id=number_sms refersto=1>%2$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí quốc tế&lt;/b>&lt;/font> để kích hoạt lại.&lt;br/>Toàn bộ phí SMS phát sinh từ các thao tác trên do nhà mạng thu. Xiaomi không tính phí các tin nhắn này.&lt;br />&lt;br />Chúng tôi sẽ bảo vệ thông tin cá nhân của bạn theo luật, quy định và chính sách quyền riêng tư liên quan.&lt;br />Để hoạt động bình thường, các dịch vụ này cần kết nối Internet và cần các quyền sau để thu thập thông tin cá nhân của bạn:&lt;br />• Vị trí:&lt;br />Để định vị thiết bị và chuyển sang Chế độ mất máy&lt;br />• Gửi SMS:&lt;br />Để định vị thiết bị khi không kết nối Internet&lt;br />• Truy cập thông tin thiết bị:&lt;br />Để lấy số điện thoại nhằm định vị thiết bị khi không kết nối Internet&lt;br />Nếu bạn không đồng ý cấp các quyền này, bạn sẽ không thể sử dụng dịch vụ này.&lt;br />Hãy đọc và đồng ý với &lt;a href=%3$s>&lt;u>Thỏa thuận người dùng&lt;/u>&lt;/a> và &lt;a href=%4$s>&lt;u>Chính sách quyền riêng tư&lt;/u>&lt;/a> của chúng tôi trước khi sử dụng dịch vụ.&lt;br />"</string>
     <string name="privacy_doc_finddevice_with_telephony_feature_phone_with_common_charge_hint_new">"Chào mừng đến với Tìm thiết bị! Bạn có thể dùng dịch vụ này để định vị, khóa hoặc xóa dữ liệu trên thiết bị khi bị mất. Bạn có thể truy cập &lt;font color=#3482FF>&lt;b>i.mi.com&lt;/b>&lt;/font> để định vị, khóa hoặc đặt lại thiết bị.&lt;br />&lt;br />Để kích hoạt các dịch vụ này, máy sẽ gửi &lt;xliff:g id=number_sms refersto=1>%1$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí&lt;/b>&lt;/font>. Khi bạn đổi thẻ SIM, máy sẽ tự động gửi &lt;xliff:g id=number_sms refersto=1>%2$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí&lt;/b>&lt;/font> để kích hoạt lại.&lt;br/>Toàn bộ phí SMS phát sinh từ các thao tác trên do nhà mạng thu. Xiaomi không tính phí các tin nhắn này.&lt;br />&lt;br />Chúng tôi sẽ bảo vệ thông tin cá nhân của bạn theo luật, quy định và chính sách quyền riêng tư liên quan.&lt;br />Để hoạt động bình thường, các dịch vụ này cần kết nối Internet và cần các quyền sau để thu thập thông tin cá nhân của bạn:&lt;br />• Vị trí:&lt;br />Để định vị thiết bị và chuyển sang Chế độ mất máy&lt;br />• Gửi SMS:&lt;br />Để định vị thiết bị khi không kết nối Internet&lt;br />• Truy cập thông tin thiết bị:&lt;br />Để lấy số điện thoại nhằm định vị thiết bị khi không kết nối Internet&lt;br />Nếu bạn không đồng ý cấp các quyền này, bạn sẽ không thể sử dụng dịch vụ này.&lt;br />Hãy đọc và đồng ý với &lt;a href=%3$s>&lt;u>Thỏa thuận người dùng&lt;/u>&lt;/a> và &lt;a href=%4$s>&lt;u>Chính sách quyền riêng tư&lt;/u>&lt;/a> của chúng tôi trước khi sử dụng dịch vụ.&lt;br />"</string>
     <string name="privacy_doc_finddevice_with_telephony_feature_phone_with_domestic_charge_hint_new">"Chào mừng đến với Tìm thiết bị! Bạn có thể dùng dịch vụ này để định vị, khóa hoặc xóa dữ liệu trên thiết bị khi bị mất. Bạn có thể truy cập &lt;font color=#3482FF>&lt;b>i.mi.com&lt;/b>&lt;/font> để định vị, khóa hoặc đặt lại thiết bị.&lt;br />&lt;br />Để kích hoạt các dịch vụ này, máy sẽ gửi &lt;xliff:g id=number_sms refersto=1>%1$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí trong nước&lt;/b>&lt;/font>. Khi bạn đổi thẻ SIM, máy sẽ tự động gửi &lt;xliff:g id=number_sms refersto=1>%2$d&lt;/xliff:g>&lt;font color=#3482FF>&lt;b> SMS tính phí trong nước&lt;/b>&lt;/font> để kích hoạt lại.&lt;br/>Toàn bộ phí SMS phát sinh từ các thao tác trên do nhà mạng thu. Xiaomi không tính phí các tin nhắn này.&lt;br />&lt;br />Chúng tôi sẽ bảo vệ thông tin cá nhân của bạn theo luật, quy định và chính sách quyền riêng tư liên quan.&lt;br />Để hoạt động bình thường, các dịch vụ này cần kết nối Internet và cần các quyền sau để thu thập thông tin cá nhân của bạn:&lt;br />• Vị trí:&lt;br />Để định vị thiết bị và chuyển sang Chế độ mất máy&lt;br />• Gửi SMS:&lt;br />Để định vị thiết bị khi không kết nối Internet&lt;br />• Truy cập thông tin thiết bị:&lt;br />Để lấy số điện thoại nhằm định vị thiết bị khi không kết nối Internet&lt;br />Nếu bạn không đồng ý cấp các quyền này, bạn sẽ không thể sử dụng dịch vụ này.&lt;br />Hãy đọc và đồng ý với &lt;a href=%3$s>&lt;u>Thỏa thuận người dùng&lt;/u>&lt;/a> và &lt;a href=%4$s>&lt;u>Chính sách quyền riêng tư&lt;/u>&lt;/a> của chúng tôi trước khi sử dụng dịch vụ.&lt;br />"</string>
+    <string name="picker_title_none_selected">Chọn số điện thoại</string>
+    <string name="share_sdk_search_online_title">Tìm kiếm trên mạng</string>
 </resources>
