@@ -30,90 +30,90 @@
     </plurals>
     <!-- ===== CHƯA DỊCH (bin/missing.py) ===== -->
     <plurals name="a_hour_ago">
-        <item quantity="other">1 hour ago</item>
+        <item quantity="other">1 giờ trước</item>
     </plurals>
     <plurals name="code_device_offline_days">
-        <item quantity="other">Offline for %1$d days</item>
+        <item quantity="other">Ngoại tuyến %1$d ngày</item>
     </plurals>
     <plurals name="day_ago">
-        <item quantity="other">%1$d days ago</item>
+        <item quantity="other">%1$d ngày trước</item>
     </plurals>
     <plurals name="find_device_detail_distance_range_km">
         <item quantity="other">%1$s km</item>
     </plurals>
     <plurals name="find_tag_follow_you">
-        <item quantity="other">Detected %d items near you. Tap to view details.</item>
+        <item quantity="other">Phát hiện %d đồ vật ở gần bạn. Nhấn để xem chi tiết.</item>
     </plurals>
     <plurals name="half_hour_ago">
-        <item quantity="other">Half an hour ago</item>
+        <item quantity="other">Nửa giờ trước</item>
     </plurals>
     <plurals name="hour_ago">
-        <item quantity="other">%1$d hrs ago</item>
+        <item quantity="other">%1$d giờ trước</item>
     </plurals>
     <plurals name="in_a_hour">
-        <item quantity="other">In 1 hour</item>
+        <item quantity="other">Sau 1 giờ</item>
     </plurals>
     <plurals name="in_half_hour">
-        <item quantity="other">In half an hour</item>
+        <item quantity="other">Sau nửa giờ</item>
     </plurals>
     <plurals name="in_less_than_one_minute">
-        <item quantity="other">Immediately</item>
+        <item quantity="other">Ngay lập tức</item>
     </plurals>
     <plurals name="in_num_minutes">
-        <item quantity="other">in %d minutes</item>
+        <item quantity="other">sau %d phút</item>
     </plurals>
     <plurals name="less_than_one_minute_ago">
-        <item quantity="other">Just now</item>
+        <item quantity="other">Vừa xong</item>
     </plurals>
     <plurals name="message_board_max_count_toast">
-        <item quantity="other">Enter up to %d characters</item>
+        <item quantity="other">Nhập tối đa %d ký tự</item>
     </plurals>
     <plurals name="minute_ago">
-        <item quantity="other">%1$d mins ago</item>
+        <item quantity="other">%1$d phút trước</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d new notifications</item>
+        <item quantity="other">%d thông báo mới</item>
     </plurals>
     <plurals name="name_too_long_please_retry_2">
-        <item quantity="other">You can enter up to %1$d characters</item>
+        <item quantity="other">Bạn có thể nhập tối đa %1$d ký tự</item>
     </plurals>
     <plurals name="num_minutes_ago">
-        <item quantity="other">%d minutes ago</item>
+        <item quantity="other">%d phút trước</item>
     </plurals>
     <plurals name="precise_find_distance">
-        <item quantity="other">%1$s m away</item>
+        <item quantity="other">Cách %1$s m</item>
     </plurals>
     <plurals name="precise_find_distance_back">
-        <item quantity="other">%1$s m behind</item>
+        <item quantity="other">%1$s m phía sau</item>
     </plurals>
     <plurals name="precise_find_distance_back_left">
-        <item quantity="other">%1$s m behind on the left</item>
+        <item quantity="other">%1$s m phía sau bên trái</item>
     </plurals>
     <plurals name="precise_find_distance_back_right">
-        <item quantity="other">%1$s m behind on the right</item>
+        <item quantity="other">%1$s m phía sau bên phải</item>
     </plurals>
     <plurals name="precise_find_distance_front">
-        <item quantity="other">%1$s m ahead</item>
+        <item quantity="other">%1$s m phía trước</item>
     </plurals>
     <plurals name="precise_find_distance_front_left">
-        <item quantity="other">%1$s m ahead on the left</item>
+        <item quantity="other">%1$s m phía trước bên trái</item>
     </plurals>
     <plurals name="precise_find_distance_front_right">
-        <item quantity="other">%1$s m ahead on the right</item>
+        <item quantity="other">%1$s m phía trước bên phải</item>
     </plurals>
     <plurals name="precise_find_distance_left">
-        <item quantity="other">%1$s m to the left</item>
+        <item quantity="other">%1$s m bên trái</item>
     </plurals>
     <plurals name="precise_find_distance_near">
-        <item quantity="other">%1$s m nearby</item>
+        <item quantity="other">%1$s m ở gần</item>
     </plurals>
     <plurals name="precise_find_distance_right">
-        <item quantity="other">%1$s m to the right</item>
+        <item quantity="other">%1$s m bên phải</item>
     </plurals>
     <plurals name="precise_find_volume_reminder_confirm_time">
-        <item quantity="other">Play (%d)</item>
+        <item quantity="other">Phát (%d)</item>
     </plurals>
     <plurals name="week_ago">
-        <item quantity="other">%1$d weeks ago</item>
+        <item quantity="other">%1$d tuần trước</item>
     </plurals>
 </resources>
