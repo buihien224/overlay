@@ -2560,7 +2560,7 @@ Nếu quyền này bật, ứng dụng sẽ xuất hiện dưới dạng lựa c
     <string name="communal_settings_summary">Các chế độ cài đặt dùng chung</string>
     <string name="communal_settings_title">Dùng chung</string>
     <string name="complete_parameters">Tất cả thông số</string>
-    <string name="complete_parameters_new">Thông tin và và thông số chi tiết</string>
+    <string name="complete_parameters_new">Thông tin và thông số chi tiết</string>
     <string name="complete_settings">Cài đặt chung</string>
     <string name="computer_backup_summary">Sao lưu và khôi phục các mục bằng máy tính</string>
     <string name="computer_backup_title">Máy tính</string>

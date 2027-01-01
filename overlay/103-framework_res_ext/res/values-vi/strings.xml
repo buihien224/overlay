@@ -1027,4 +1027,14 @@ hoặc nhấn nút Tăng âm lượng
     <string name="wallpaper_group_butterfly_title">Bướm</string>
     <string name="wallpaper_group_creatures_title">Kỳ quan sinh vật</string>
     <string name="wallpaper_group_fold_dynamic_title">Hình nền động cho màn hình gập</string>
+    <string name="toast_unlock_to_use_key">Mở khóa để tiếp tục</string>
+    <string name="double_tap_power_wallet_launch_failed">Không thể mở ví mặc định. Hãy đổi ví rồi thử lại.</string>
+    <string name="double_tap_power_wallet_not_supported">Không thể mở ví mặc định bằng cách nhấn đúp nút Nguồn. Hãy thay đổi cài đặt ví.</string>
+    <string name="sc_size_compat_control_unsupported_toast">Chỉ hoạt động với một số ứng dụng ở chế độ dọc</string>
+    <string name="wallpaper_group_entertainment_title">Giải trí</string>
+    <string name="wallpaper_group_life_title">Phong cách sống</string>
+    <string name="wallpaper_group_miguang_title">Ánh sáng</string>
+    <string name="wallpaper_group_smart_title">Nhà thông minh và xe</string>
+    <string name="wallpaper_group_tools_title">Công cụ</string>
+    <string name="wallpaper_group_weather_title">Thời tiết và lịch</string>
 </resources>
